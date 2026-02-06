@@ -1,0 +1,5 @@
+dependencies {
+    implementation project(':wallet-common')
+    implementation project(':wallet-command')
+    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
+}

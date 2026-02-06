@@ -1,0 +1,5 @@
+rootProject.name = 'wallet-system'
+include 'wallet-common'
+include 'wallet-command'
+include 'wallet-query'
+include 'wallet-app'
